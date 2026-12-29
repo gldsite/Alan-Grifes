@@ -58,3 +58,16 @@ dialog{margin:auto;border:0;width:min(860px,94%);max-height:90vh;padding:20px}di
 .product-grid,.mizuno-clips{grid-template-columns:repeat(2,1fr)}.collection-grid,.store-grid{grid-template-columns:1fr}.hero-art{height:440px}.main-frame{height:370px}.year{font-size:90px}}
 .videos-section .behind-layout{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.videos-grid{max-width:340px}.extra-wrap{margin-top:18px}
 @media(max-width:850px){.videos-section .behind-layout{grid-template-columns:1fr}}
+
+/* animações */
+a.hero-frame{display:block;cursor:pointer;transition:translate .35s,scale .35s,box-shadow .35s}
+a.hero-frame img{transition:filter .35s}
+a.hero-frame:hover,a.hero-frame:focus-visible{translate:0 -12px;scale:1.06;z-index:3;box-shadow:0 24px 50px #000c}
+a.hero-frame:hover img{filter:brightness(1.1)}a.hero-frame:active{scale:.98}
+.collection-card{overflow:hidden}.collection-card img{transition:scale .5s}.collection-card:hover img{scale:1.07}
+.btn{transition:translate .25s,box-shadow .25s}.btn:hover{translate:0 -3px;box-shadow:0 8px 20px #0005}
+.anim{opacity:0;translate:0 40px;transition:opacity .7s,translate .7s}.anim.in{opacity:1;translate:0 0}
+.floating{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;flex-direction:column;gap:12px}
+.floating a{width:56px;height:56px;border-radius:50%;background:#111;color:#fff;border:2px solid #fff;display:grid;place-items:center;box-shadow:0 6px 18px #0006;transition:.25s}
+.floating a:hover{background:#fff;color:#111;border-color:#111;scale:1.12}.floating svg{width:30px;height:30px}
+.footer{padding-bottom:110px}
